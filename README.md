@@ -46,15 +46,5 @@
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Turborepo](https://img.shields.io/badge/turborepo-%23EF4444.svg?style=for-the-badge&logo=turborepo&logoColor=white)
 
-# 📊 GitHub Stats
 
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=techvaness&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=techvaness&theme=tokyonight&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=techvaness&theme=tokyonight&hide_border=false&layout=compact)
-
-![](https://github-profile-trophy.vercel.app/?username=techvaness&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
-
-</div>
 
